@@ -26,7 +26,7 @@ I develop native solutions for FreeBSD and applications for the Apple ecosystem,
   </tr>
 </table>
 
-My other projects, with those that are not open source, are on [my website](https://www.pietrogdamico.com/#projects).
+I also have a website: [pietrogdamico.com](https://www.pietrogdamico.com).
 
 ## What I work with
 
@@ -39,6 +39,6 @@ My other projects, with those that are not open source, are on [my website](http
 
 ## Where to find me
 
-[pietrogdamico.com](https://www.pietrogdamico.com) · [X](https://x.com/Pietrogdamico) · [Telegram](https://t.me/pietrogdamico)
+[X](https://x.com/Pietrogdamico) · [Telegram](https://t.me/pietrogdamico)
 
 <sub>FreeBSD is a registered trademark of The FreeBSD Foundation. The other names belong to their owners.</sub>
