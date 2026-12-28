@@ -26,8 +26,6 @@ I develop native solutions for FreeBSD and applications for the Apple ecosystem,
   </tr>
 </table>
 
-[**TMPlayer for Apple**](https://github.com/Killua99x/TMPlayer-for-apple): a player for the videos in your own Telegram chats, on iPhone and iPad, built from TMPlayer for Android. GPL-3.0. The repository is archived, so it is read-only; its releases are still there. Unofficial: not affiliated with Telegram, nor with TMPlayer for Android or its creator.
-
 My other projects, with those that are not open source, are on [my website](https://www.pietrogdamico.com/#projects).
 
 ## What I work with
